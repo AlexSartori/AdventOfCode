@@ -1,0 +1,10 @@
+[package]
+name = "aoc26"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+
+[[bin]]
+name = "aoc26"
+path = "main.rs"
