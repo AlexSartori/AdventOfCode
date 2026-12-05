@@ -1,8 +1,8 @@
-mod day02;
+mod day05;
 
 fn main() {
     let input = std::io::stdin().lines();
     let lines = input.map(|l| l.unwrap());
-    let res = day02::part_two(lines);
+    let res = day05::part_two(lines);
     println!("{}", res);
 }
